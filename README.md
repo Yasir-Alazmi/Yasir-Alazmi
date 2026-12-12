@@ -12,7 +12,7 @@ I build machine learning systems end to end: training and evaluating models, the
 
 ### [Skin lesion classification (HAM10000)](https://github.com/Yasir-Alazmi/skin-lesion-classification)
 Seven-class dermoscopy classification in PyTorch (timm).
-- A ConvNeXt-S ensemble reaches **0.819 balanced accuracy** (95% CI 0.783–0.852) on a lesion-grouped held-out test set of 1,503 images. A ViT-B/16 baseline reaches 0.712.
+- An ensemble of ImageNet-pretrained ConvNeXt-S models, fine-tuned on HAM10000, reaches **0.819 balanced accuracy** (95% CI 0.783–0.852) on a lesion-grouped held-out test set of 1,503 images. A fine-tuned ViT-B/16 baseline reaches 0.712.
 - I retracted an earlier 94.2% accuracy result that could not be reproduced, and re-evaluated with lesion-level splits and bootstrap confidence intervals.
 - Training sweeps ran on Kaggle GPUs. Negative results are reported too.
 - 74 tests, CI.
