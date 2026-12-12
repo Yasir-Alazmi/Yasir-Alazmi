@@ -2,7 +2,7 @@
 
 **AI / ML engineer · B.Sc. Artificial Intelligence, University of Hail (expected December 2026) · Saudi Arabia**
 
-I build machine learning systems end to end: training and evaluating models, then putting them behind tested APIs and shipping them. I care most about honest evaluation: every number in the projects below links to a committed result file.
+I build machine learning systems end to end: training and evaluating models, then putting them behind tested APIs and shipping them. I care most about honest evaluation: every number in the public projects below comes from a committed result file in its repository.
 
 [LinkedIn](https://www.linkedin.com/in/yasir-alazmi) · [Kaggle](https://www.kaggle.com/yasirnalazmi) · [Email](mailto:yasir.alazmi@outlook.sa)
 
