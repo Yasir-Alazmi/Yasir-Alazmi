@@ -18,9 +18,10 @@ Seven-class dermoscopy classification in PyTorch (timm).
 - 55 tests, CI.
 
 ### UFUQ: bilingual academic assistant for University of Hail students (team lead)
-A retrieval-augmented assistant that answers student questions in Arabic and English from 273 official university documents. I designed and built it, and lead the project team. It is live at [ufuq.space](https://ufuq.space). The code is private for now.
-- Hybrid retrieval in PostgreSQL: full-text search and pgvector HNSW, merged with Reciprocal Rank Fusion. Embeddings are bge-m3, served with Ollama.
-- A PDF ingestion pipeline with a page-quality gate and an OCR cross-check for damaged pages.
+A retrieval-augmented assistant that answers student questions in Arabic and English from over 150 official university documents, citing the document and page for every answer. I designed and built it, and lead the project team. It is live at [ufuq.space](https://ufuq.space). The code is private for now.
+- Hybrid retrieval in PostgreSQL: pgvector HNSW search, re-ranked with full-text search through Reciprocal Rank Fusion. Embeddings are bge-m3, served with Ollama.
+- A PDF ingestion pipeline that rejects pages with broken Arabic text and replaces them with proofread OCR transcripts that pass automatic checks.
+- A fixed set of 150 questions with known answers (document and page) to catch regressions, and 1,841 backend tests passing in CI.
 - A Fastify/TypeScript API and a Next.js web app, deployed with Docker Compose and Nginx on AWS.
 
 ### [Hybrid retrieval for RAG: reference implementation](https://github.com/Yasir-Alazmi/hybrid-rag-rbac)
