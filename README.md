@@ -15,7 +15,7 @@ Seven-class dermoscopy classification in PyTorch (timm).
 - A ConvNeXt-S ensemble reaches **0.819 balanced accuracy** (95% CI 0.783–0.852) on a lesion-grouped held-out test set of 1,503 images. A ViT-B/16 baseline reaches 0.712.
 - I retracted an earlier 94.2% accuracy result that could not be reproduced, and re-evaluated with lesion-level splits and bootstrap confidence intervals.
 - Training sweeps ran on Kaggle GPUs. Negative results are reported too.
-- 55 tests, CI.
+- 74 tests, CI.
 
 ### UFUQ: bilingual academic assistant for University of Hail students (team lead)
 A retrieval-augmented assistant that answers student questions in Arabic and English from over 150 official university documents, citing the document and page for every answer. I designed and built it, and lead the project team. It is live at [ufuq.space](https://ufuq.space). The code is private for now.
